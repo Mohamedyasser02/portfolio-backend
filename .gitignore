@@ -31,8 +31,11 @@ coverage/
 .tmp/
 tmp/
 
-# Uploads (user-generated content)
-uploads/
+# Uploads (keep folder, ignore content)
+uploads/*
+!uploads/.gitkeep
+
+
 
 # OS / Editor files
 .DS_Store
